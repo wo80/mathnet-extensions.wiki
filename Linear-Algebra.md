@@ -9,9 +9,8 @@ For a list of available extension methods, see the benchmarks section below.
 ### New features
 
 ### Benchmark
-Extensions to the Math.NET Numerics software package.
 
-| Tables                      |      |     |       |
+| Method                      | Math.NET | Extension |       |
 | --------------------------- |-----:| ---:| ----- |
 |           Multiply (Vector) | 1517 | 438 | +     |
 | Transpose Multiply (Vector) | 2569 |   4 | ++++  |
