@@ -1,4 +1,4 @@
-# MathNet.Numerics.LinearAlgebra extensions
+## MathNet.Numerics.LinearAlgebra extensions
 
 IMPORTANT: most of the extensions are restricted to `Double` and `Complex` types.
 
