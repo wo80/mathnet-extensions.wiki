@@ -9,7 +9,7 @@ For a list of available extension methods, see the benchmarks section below. Mos
 ### New features
 
 * CoordinateStorage: somewhat like Math.NET's `CreateMatrix.SparseOfIndexed(...)`.
-* Preconditioned CG (iterative solver for symmetric problems)
+* Preconditioned CG (iterative solver for spd problems)
 * SSOR preconditioner (for preconditioning of symmetric problems, used with PCG)
 
 ### Benchmark
