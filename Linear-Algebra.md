@@ -1,35 +1,40 @@
 ## MathNet.Numerics.LinearAlgebra extensions
 
-IMPORTANT: most of the extensions are restricted to `Double` and `Complex` types.
+IMPORTANT: at the moment, most extensions are available for `Double` and `Complex` types only.
 
 ### Extension methods
 
-For a list of available extension methods, see the benchmarks section below.
+For a list of available extension methods, see the benchmarks section below. Most methods will be prefixed `Fast` (for example `FastKroneckerProduct`), so it's easy to find them.
 
 ### New features
 
+* CoordinateStorage: somewhat like Math.NET's `CreateMatrix.SparseOfIndexed(...)`.
+* Preconditioned CG (iterative solver)
+* SSOR preconditioner (for preconditioning of symmetric problems, used with PCG)
+
 ### Benchmark
 
-| Method                      | Math.NET | Extension |       |
-| --------------------------- |-----:| ---:| ----- |
-|           Multiply (Vector) | 1517 | 438 | +     |
-| Transpose Multiply (Vector) | 2569 |   4 | ++++  |
-|                         Add |  784 | 242 | +     |
-|                    Multiply |  805 | 710 |       |
-|           Kronecker Product | 4879 |  20 | +++   |
-|                   Transpose |   85 |  73 |       |
-|              Lower Triangle | 2358 |  54 | ++    |
-|              Upper Triangle | 1351 |  14 | ++    |
-|                 Extract Row |  817 |   5 | +++   |
-|                Extract Rows |  858 |   6 | +++   |
-|                Permute Rows | 2595 |   3 | ++++  |
-|             Permute Columns | 3342 |   2 | +++++ |
-|                  Clear Rows |   63 |  74 |       |
-|               Clear Columns |   71 |  77 |       |
-|                   Row Norms |  140 |  24 | +     |
-|                Column Norms |  180 |  37 | +     |
-|                  Scale Rows |  266 |  12 | ++    |
-|               Scale Columns |  331 |  17 | ++    |
-|              Normalize Rows |  334 |  25 | ++    |
-|           Normalize Columns |  321 |  38 | +     |
-|       Add Diagonal (Matrix) | 6576 |  23 | +++   |
+```
+OS = Microsoft Windows NT 6.1.7601 Service Pack 1
+Processor = AMD Phenom(tm) II X2 550 Processor, ProcessorCount = 2
+CLR = MS.NET 4.0.30319.42000 (32-bit RELEASE)
+```
+
+|      Method      | Math.NET | Extension |     |
+| ---------------- |---------:| ---------:| --- |
+|           Multiply (Vector) | 1513 ms |  395 ms | +     |
+| Transpose Multiply (Vector) | 1589 ms |    3 ms | ++++  |
+|                         Add |  795 ms |  295 ms | +     |
+|           Kronecker Product | 5991 ms |    6 ms | ++++  |
+|              Lower Triangle | 6078 ms |   63 ms | ++    |
+|              Upper Triangle | 3479 ms |   22 ms | +++   |
+|                Extract Rows |  525 ms |    5 ms | +++   |
+|                Permute Rows | 2495 ms |    4 ms | ++++  |
+|             Permute Columns | 3306 ms |    4 ms | ++++  |
+|                   Row Norms |  118 ms |   26 ms | +     |
+|                Column Norms |  123 ms |   33 ms | +     |
+|                  Scale Rows |  287 ms |    8 ms | ++    |
+|               Scale Columns |  338 ms |   16 ms | ++    |
+|              Normalize Rows |  262 ms |   29 ms | +     |
+|           Normalize Columns |  287 ms |   37 ms | +     |
+|       Add Diagonal (Matrix) | 5296 ms |   15 ms | +++   |
