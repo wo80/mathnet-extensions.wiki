@@ -4,12 +4,12 @@ IMPORTANT: at the moment, most extensions are available for `Double` and `Comple
 
 ### Extension methods
 
-For a list of available extension methods, see the benchmarks section below. Most methods will be prefixed `Fast` (for example `FastKroneckerProduct`), so it's easy to find them.
+For a list of available extension methods, see the benchmarks section below. Most methods will be prefixed `Fast` (for example `FastKroneckerProduct`), so it's easy to distinguish them from Math.NETs methods and easy to find them in IntelliSense.
 
 ### New features
 
 * CoordinateStorage: somewhat like Math.NET's `CreateMatrix.SparseOfIndexed(...)`.
-* Preconditioned CG (iterative solver)
+* Preconditioned CG (iterative solver for symmetric problems)
 * SSOR preconditioner (for preconditioning of symmetric problems, used with PCG)
 
 ### Benchmark
