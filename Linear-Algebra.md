@@ -2,13 +2,13 @@
 
 All contributions here are primarily targeted at sparse matrix operations. There are a couple of methods in Math.NET that are just not optimized for sparse storage, so the extension methods presented here should fill the gap (hopefully, optimized versions will be included in Math.NET over time).
 
-Besides CPU performance, Math.NET is also lacking some control over memory allocations. The extension methods will, for example, allow you to create the transpose of a sparse matrix, copying it to an already allocated matrix, or making a matrix upper or lower triangular _in-place_. You can compute the residual `b - A*x` without allocating any temporary verctor storage, using the `matrix.Multiply(double alpha, Vector x, double beta, Vector y)` method, or compute the transpose matrix vector product without actually computing (thus allocating memory for) the transposed matrix.
+Besides CPU performance, Math.NET is also lacking some control over memory allocations. The extension methods will, for example, allow you to create the transpose of a sparse matrix, copying it to an already allocated matrix, or making a matrix upper or lower triangular _in-place_. You can compute the residual `b - A*x` without allocating any temporary verctor storage, using the appropriate `matrix.Multiply` method, or compute the transpose matrix vector product without actually computing (thus allocating memory for) the transposed matrix, using the `matrix.TransposeMultiply` method.
 
 ### Extension methods
 
-IMPORTANT: at the moment, most extensions are available for `Double` and `Complex` types only.
+_IMPORTANT_: at the moment, extensions are available for `Double` and `Complex` types only.
 
-For a list of available extension methods, see the benchmarks section below. Most methods will be prefixed `Fast` (for example `FastKroneckerProduct`), so it's easy to find them.
+For a list of available extension methods, see the benchmarks section below. Most methods will be prefixed `Fast` (for example `FastKroneckerProduct`) to avoid naming conficts (and make it easy to find them using IntelliSense). In general, the extension methods will be available for the specific type only, so , for example, always make sure you are using the `SparseMatrix` type and not a parent type like `Matrix<double>`.
 
 ### New features
 
