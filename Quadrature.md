@@ -2,12 +2,12 @@
 
 Adaptive quadrature:
 
-* `AdaptiveGaussLobatto` integrator:
+* `AdaptiveGaussLobatto`:
 W. Gander and W. Gautschi, _Adaptive Quadrature - Revisited_,
 BIT Vol. 40, No. 1, March 2000, pp. 84-101.
 Available online at https://www.inf.ethz.ch/personal/gander/
 
-* `AdaptiveMixedDasDash` integrator:
+* `AdaptiveMixedDasDash`:
 Debasish Das, Rajani B. Dash, _Application of Mixed Quadrature Rules in the Adaptive Quadrature Routine_, 
 Gen. Math. Notes, Vol. 18, No. 1, September, 2013, pp. 46-63.
 Available online at http://www.geman.in
