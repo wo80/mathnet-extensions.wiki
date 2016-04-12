@@ -2,7 +2,7 @@
 
 All contributions here are primarily targeted at sparse matrix operations. There are a couple of methods in Math.NET that are just not optimized for sparse storage, so the extension methods presented here should fill the gap (hopefully, optimized versions will be included in Math.NET over time).
 
-Besides CPU performance, Math.NET is also lacking some control over memory allocations. The extension methods will, for example, allow you to create the transpose of a sparse matrix, copying it to an already allocated matrix, or making a matrix upper or lower triangular _in-place_. You can compute the residual `b - A*x` without allocating any temporary vector storage, using the appropriate `matrix.Multiply` method, or compute the transpose matrix vector product without actually computing (thus allocating memory for) the transposed matrix, using the `matrix.TransposeMultiply` method.
+Besides CPU performance, Math.NET is also lacking some control over memory allocations. The extension methods will, for example, allow you to create the transpose of a sparse matrix, copying it to an already allocated matrix, or making a matrix upper or lower triangular _in-place_. You can compute the residual `b - A*x` without allocating any temporary vector storage, using the appropriate `matrix.Multiply` method, or compute the transpose matrix vector product without actually computing (thus allocating memory for) the transposed matrix.
 
 ### Extension methods
 
@@ -13,7 +13,7 @@ For a list of available extension methods, see the benchmarks section below. Mos
 ### New features
 
 * CoordinateStorage: like `CreateMatrix.SparseOfIndexed()`, just ... better.
-* Sparse matrix generator (`CreateSparse` class): `Eye`, `Random`, `RandomSymmetric`, `Laplacian`, `Wathen`
+* Sparse matrix generator `CreateSparse`: `Zeros`, `Eye`, `Random`, `RandomSymmetric`, `Laplacian`, `Wathen`
 
 ### Iterative solvers
 
