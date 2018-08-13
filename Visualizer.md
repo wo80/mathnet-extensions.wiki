@@ -9,4 +9,4 @@ Copy the following DLLs to `My Documents\{VisualStudioVersion}\Visualizers`:
 * MathNet.Numerics.Data.Matlab.dll
 * MathNet.Numerics.Data.Text.dll
 
-See [MSDN How to: Install a Visualizer](https://msdn.microsoft.com/en-us/library/sb2yca43.aspx)
+See [How to: Install a Visualizer](https://docs.microsoft.com/en-us/visualstudio/debugger/how-to-install-a-visualizer)
