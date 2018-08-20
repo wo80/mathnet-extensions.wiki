@@ -1,4 +1,4 @@
-Original Fortran sources from https://www.unige.ch/~hairer/software.html converted to C# (using f2c).
+Original Fortran sources from http://www.unige.ch/~hairer/software.html converted to C# (using f2c).
 
 All solvers support adaptive step size selection and dense output:
 
