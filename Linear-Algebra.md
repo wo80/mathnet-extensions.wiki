@@ -23,31 +23,31 @@ For a list of available extension methods, see the benchmarks section below. Mos
 
 ### Benchmark
 
-|      Method      | Math.NET | Extension |     |
-| ---------------- |---------:| ---------:| --- |
-|           Multiply (Vector) |  756 ms |  200 ms | +     |
-| Transpose Multiply (Vector) | 1308 ms |    1 ms | +++++ |
-|                         Add |  403 ms |  122 ms | +     |
-|           Kronecker Product | 1918 ms |    3 ms | ++++  |
-|              Lower Triangle | 3070 ms |   30 ms | +++   |
-|              Upper Triangle | 1770 ms |   13 ms | +++   |
-|                     Get Row |  411 ms |    3 ms | +++   |
-|                Extract Rows |  424 ms |    4 ms | +++   |
-|             Extract Columns |  538 ms |  110 ms | +     |
-|                Replace Rows | 2018 ms |   27 ms | ++    |
-|                Permute Rows |  846 ms |    4 ms | +++   |
-|             Permute Columns | 1101 ms |    3 ms | +++   |
-|                   Row Norms |  313 ms |   12 ms | ++    |
-|                Column Norms |   81 ms |   13 ms | +     |
-|                  Scale Rows |  365 ms |    4 ms | ++    |
-|               Scale Columns |  303 ms |    6 ms | ++    |
-|              Normalize Rows |  234 ms |   10 ms | ++    |
-|           Normalize Columns |  149 ms |   17 ms | +     |
-|       Add Diagonal (Matrix) | 3600 ms |   11 ms | +++   |
+|      Method                 | Math.NET | Extension |     |
+| --------------------------- |---------:| ---------:| --- |
+|           Multiply (Vector) |   227 ms |     54 ms | +   |
+| Transpose Multiply (Vector) |     4 ms |      1 ms | +   |
+|                         Add |   116 ms |     33 ms | +   |
+|           Kronecker Product |   390 ms |      3 ms | +++ |
+|              Lower Triangle |   700 ms |     21 ms | ++  |
+|              Upper Triangle |   393 ms |     27 ms | ++  |
+|                     Get Row |   128 ms |      2 ms | ++  |
+|                Extract Rows |    15 ms |      2 ms | +   |
+|             Extract Columns |   159 ms |     75 ms | +   |
+|                Replace Rows |   351 ms |      5 ms | ++  |
+|                Permute Rows |   195 ms |      1 ms | +++ |
+|             Permute Columns |   244 ms |      1 ms | +++ |
+|                   Row Norms |    23 ms |      6 ms | +   |
+|                Column Norms |    22 ms |      6 ms | +   |
+|                  Scale Rows |    38 ms |      2 ms | ++  |
+|               Scale Columns |    48 ms |      2 ms | ++  |
+|              Normalize Rows |    44 ms |      4 ms | ++  |
+|           Normalize Columns |    65 ms |      6 ms | ++  |
+|       Add Diagonal (Matrix) |  1069 ms |      5 ms | +++ |
 
-Environment:
+Math.NET Numerics 4.15.0, Environment:
 ```
-OS = Microsoft Windows NT 6.1.7601 Service Pack 1
-Processor = AMD Phenom(tm) II X2 550 Processor, ProcessorCount = 2
-CLR = MS.NET 4.0.30319.42000 (32-bit RELEASE)
+OS=Microsoft Windows NT 10.0.19042.0
+Processor=AMD Ryzen 5 3600 6-Core Processor, ProcessorCount=12
+CLR=MS.NET 6.0.0, Arch=64-bit RELEASE
 ```
